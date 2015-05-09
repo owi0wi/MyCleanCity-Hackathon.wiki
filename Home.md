@@ -7,4 +7,4 @@ http://pixelhandler.com/posts/develop-a-restful-api-using-nodejs-with-express-an
 http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/
 
 lien serveur :+1: 
-http://localhost/mycleancity-hackathon/mycleancity/index.php/uploadController/dataPushed
+http://148.60.75.78/mycleancity-hackathon/mycleancity/index.php/uploadController/dataPushed
